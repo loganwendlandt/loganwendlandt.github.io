@@ -22,6 +22,6 @@ The repository name determines the default user-site address. Do not add a custo
 
 ## Review before publication
 
-The new lesson is explicitly labeled as AI-assisted and pending Logan’s review. It is not claimed as prior military work. Education and clearance details appear in the resume download as supplied; confirm their accuracy before publication. Add verified technical platforms and results as they become available.
+The public lessons are labeled as sample training material and include Logan’s contact email. Education and clearance details appear in the resume download as supplied; confirm their accuracy before publication. Add verified technical platforms and results as they become available.
 
 The contact email is public. There is no contact form, tracking, or visitor-data storage.
